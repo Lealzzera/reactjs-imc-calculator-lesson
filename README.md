@@ -13,3 +13,6 @@ Project made by:
 - Nicolas Sinegalia Nascimento
 - Noah Vieira Soares
 - Wellington Araujo de Santana
+
+
+<img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/8522a7cd-c81e-4ce5-8ca3-0a72335b3762" />
