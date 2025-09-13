@@ -1,0 +1,12 @@
+.buttonContainer {
+  width: 100%;
+}
+
+.buttonContainer button {
+  width: 100%;
+  background-color: blueviolet;
+  color: #fff;
+  border-radius: 6px;
+  height: 35px;
+  cursor: pointer;
+}

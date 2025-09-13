@@ -1,0 +1,15 @@
+.tableContainer {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.tableContainer td,
+.tableContainer th {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+tr.selected {
+  background-color: rgba(131, 1, 1, 0.658);
+}

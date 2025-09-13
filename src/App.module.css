@@ -1,0 +1,57 @@
+.mainContainer {
+  width: 100%;
+}
+
+.containerForm {
+  margin: 0 auto;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.containerForm h1 {
+  font-size: 1.2rem;
+  height: 100px;
+}
+
+.inputsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tableContainer {
+  width: 280px;
+  margin: 0 auto;
+  margin-top: 5rem;
+}
+
+@media (min-width: 800px) {
+  .containerForm h1 {
+    font-size: 2rem;
+  }
+  .mainContainer {
+    width: 100%;
+  }
+
+  .containerForm {
+    margin: 0 auto;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .inputsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .tableContainer {
+    width: 450px;
+    margin: 0 auto;
+    margin-top: 5rem;
+  }
+}
